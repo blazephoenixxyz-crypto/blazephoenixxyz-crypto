@@ -49,6 +49,5 @@ and quoting are free; see its licence for production use). Contact: contact@blaz
 
 - [hook-safety-gate-v3](https://github.com/blazephoenixxyz-crypto/hook-safety-gate-v3): default-closed admission gate for routing through Uniswap v4 hooks, MIT (alternative policies: [v2](https://github.com/blazephoenixxyz-crypto/hook-safety-gate-v2), [v1](https://github.com/blazephoenixxyz-crypto/hook-safety-gate))
 - [cicada-husk llms.txt](https://raw.githubusercontent.com/blazephoenixxyz-crypto/cicada-husk/main/llms.txt): a token-lean operating discipline for AI coding agents, Claude Code plugin, MIT
-- [imago-offline](https://github.com/blazephoenixxyz-crypto/imago-offline): offline, cited research on an Android phone, MIT
 - [brand](https://github.com/blazephoenixxyz-crypto/brand): logos and brand assets
 - [Site](https://blazephoenix.xyz): the project home
