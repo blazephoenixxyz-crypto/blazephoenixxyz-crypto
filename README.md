@@ -56,6 +56,8 @@ V2 targets Ethereum · Base · Optimism · Arbitrum · Robinhood Chain · Avalan
 
 ## BZPX supply
 
+**Official BZPX contract on Base:** [`0x2a05f61d75b0ef417b25d321da86a420ae4a6222`](https://basescan.org/token/0x2a05f61d75b0ef417b25d321da86a420ae4a6222). This is the only official BZPX contract; any other BZPX contract is fake.
+
 A fixed supply of **1,000,000,000 BZPX**:
 
 | Allocation | BZPX |
